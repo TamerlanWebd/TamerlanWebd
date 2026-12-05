@@ -43,7 +43,7 @@ TEXT = {
 };""",
         "stack_alt": [
             "Frontend: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
-            "Backend: .NET, C#, Laravel, PHP, Python, FastAPI, Node.js",
+            "Backend: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js",
             "Data and infra: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Contribution graph eaten by a snake",
@@ -70,7 +70,7 @@ TEXT = {
 };""",
         "stack_alt": [
             "Фронтенд: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
-            "Бэкенд: .NET, C#, Laravel, PHP, Python, FastAPI, Node.js",
+            "Бэкенд: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js",
             "Данные и инфраструктура: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Змейка съедает граф контрибуций",
@@ -80,7 +80,7 @@ TEXT = {
 
 ICONS = [
     "ts,js,react,nextjs,vue,nuxtjs,tailwind,vite",
-    "dotnet,cs,laravel,php,py,fastapi,nodejs",
+    "dotnet,cs,cpp,laravel,php,py,fastapi,nodejs",
     "postgres,prisma,supabase,firebase,docker,githubactions,git",
 ]
 
