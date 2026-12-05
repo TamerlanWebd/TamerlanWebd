@@ -42,9 +42,9 @@ TEXT = {
   motto: "ship it, then make it beautiful",
 };""",
         "stack_alt": [
-            "Frontend: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
-            "Backend: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js",
-            "Data and infra: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
+            "Frontend: HTML, CSS, TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
+            "Backend: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js, Express",
+            "Data and infra: PostgreSQL, MySQL, SQLite, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Contribution graph eaten by a snake",
         "footer_alt": "Jutaru, built in Kazakhstan",
@@ -69,9 +69,9 @@ TEXT = {
   motto: "сначала выпусти, потом сделай красиво",
 };""",
         "stack_alt": [
-            "Фронтенд: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
-            "Бэкенд: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js",
-            "Данные и инфраструктура: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
+            "Фронтенд: HTML, CSS, TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
+            "Бэкенд: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js, Express",
+            "Данные и инфраструктура: PostgreSQL, MySQL, SQLite, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Змейка съедает граф контрибуций",
         "footer_alt": "Jutaru, сделано в Казахстане",
@@ -79,9 +79,9 @@ TEXT = {
 }
 
 ICONS = [
-    "ts,js,react,nextjs,vue,nuxtjs,tailwind,vite",
-    "dotnet,cs,cpp,laravel,php,py,fastapi,nodejs",
-    "postgres,prisma,supabase,firebase,docker,githubactions,git",
+    "html,css,ts,js,react,nextjs,vue,nuxtjs,tailwind,vite",
+    "dotnet,cs,cpp,laravel,php,py,fastapi,nodejs,express",
+    "postgres,mysql,sqlite,prisma,supabase,firebase,docker,githubactions,git",
 ]
 
 

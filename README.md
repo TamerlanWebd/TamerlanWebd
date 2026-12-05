@@ -41,9 +41,9 @@ const jutaru = {
 </picture>
 
 <p>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Cnuxtjs%2Ctailwind%2Cvite&theme=light" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,tailwind,vite&theme=dark" height="44" alt="Frontend: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite" /></picture><br/>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet%2Ccs%2Ccpp%2Claravel%2Cphp%2Cpy%2Cfastapi%2Cnodejs&theme=light" /><img src="https://skillicons.dev/icons?i=dotnet,cs,cpp,laravel,php,py,fastapi,nodejs&theme=dark" height="44" alt="Backend: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js" /></picture><br/>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cprisma%2Csupabase%2Cfirebase%2Cdocker%2Cgithubactions%2Cgit&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,firebase,docker,githubactions,git&theme=dark" height="44" alt="Data and infra: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cts%2Cjs%2Creact%2Cnextjs%2Cvue%2Cnuxtjs%2Ctailwind%2Cvite&theme=light" /><img src="https://skillicons.dev/icons?i=html,css,ts,js,react,nextjs,vue,nuxtjs,tailwind,vite&theme=dark" height="44" alt="Frontend: HTML, CSS, TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite" /></picture><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet%2Ccs%2Ccpp%2Claravel%2Cphp%2Cpy%2Cfastapi%2Cnodejs%2Cexpress&theme=light" /><img src="https://skillicons.dev/icons?i=dotnet,cs,cpp,laravel,php,py,fastapi,nodejs,express&theme=dark" height="44" alt="Backend: .NET, C#, C++, Laravel, PHP, Python, FastAPI, Node.js, Express" /></picture><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Csqlite%2Cprisma%2Csupabase%2Cfirebase%2Cdocker%2Cgithubactions%2Cgit&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,prisma,supabase,firebase,docker,githubactions,git&theme=dark" height="44" alt="Data and infra: PostgreSQL, MySQL, SQLite, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git" /></picture>
 </p>
 
 <picture>
