@@ -23,17 +23,27 @@
 
 Я **Тамерлан**, в сети — **Jutaru**. Fullstack-разработчик из Казахстана: отвечаю за продукт целиком — от интерфейса и API до базы данных, Docker и деплоя.
 
-Сейчас довожу до ума свои проекты — скоро они появятся здесь.
+Делаю инструменты для разработчиков, которыми пользовался бы сам; первый уже вышел, следующие на подходе.
 
 ```ts
 const jutaru = {
   role: "fullstack-разработчик",
   location: "Казахстан, UTC+5",
   focus: ["продуктовый UI", "API", "базы данных", "инфраструктура и деплой"],
-  now: "довожу пет-проекты для этой страницы",
+  now: "делаю dev-инструменты, первый — envsonar",
   motto: "сначала выпусти, потом сделай красиво",
 };
 ```
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-projects-ru-light.svg" />
+  <img src="assets/section-projects-ru-dark.svg" width="100%" alt="Проекты" />
+</picture>
+
+<a href="https://github.com/jutaru-dev/envsonar"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-envsonar-ru-light.svg" />
+  <img src="assets/project-envsonar-ru-dark.svg" width="100%" alt="envsonar: находит переменные, которые код читает, а .env.example забыл" />
+</picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-ru-light.svg" />

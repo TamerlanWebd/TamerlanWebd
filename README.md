@@ -23,17 +23,27 @@
 
 I'm **Tamerlan**, online — **Jutaru**. A fullstack developer from Kazakhstan: I own the whole product, from the interface and API to the database, Docker and deploy.
 
-Right now I'm polishing my own projects — they'll land here soon.
+I build dev tools I'd want myself; the first one is out, more are on the way.
 
 ```ts
 const jutaru = {
   role: "fullstack developer",
   location: "Kazakhstan, UTC+5",
   focus: ["product UI", "APIs", "databases", "infra & deploy"],
-  now: "polishing pet projects for this page",
+  now: "building dev tools, starting with envsonar",
   motto: "ship it, then make it beautiful",
 };
 ```
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-projects-en-light.svg" />
+  <img src="assets/section-projects-en-dark.svg" width="100%" alt="Projects" />
+</picture>
+
+<a href="https://github.com/jutaru-dev/envsonar"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-envsonar-en-light.svg" />
+  <img src="assets/project-envsonar-en-dark.svg" width="100%" alt="envsonar: finds env vars your code reads but .env.example forgot" />
+</picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-en-light.svg" />

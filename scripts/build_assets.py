@@ -336,6 +336,7 @@ def banner(lang: str, theme: str) -> str:
 # one kanji per section, stamped like a seal
 SECTIONS = {
     "about": ("我", {"en": "ABOUT", "ru": "ОБО МНЕ"}),  # self
+    "projects": ("作", {"en": "PROJECTS", "ru": "ПРОЕКТЫ"}),  # make, create
     "stack": ("技", {"en": "STACK", "ru": "СТЕК"}),  # craft, technique
     "activity": ("動", {"en": "ACTIVITY", "ru": "АКТИВНОСТЬ"}),  # motion
     "contact": ("縁", {"en": "CONTACT", "ru": "СВЯЗЬ"}),  # bond, connection
@@ -429,6 +430,85 @@ def button(label: str, theme: str) -> str:
     return svg(w, h, body, style, label)
 
 
+# ---------------------------------------------------------------- projects
+
+PROJECTS = {
+    "envsonar": {
+        "name": "ENVSONAR",
+        "lines": {
+            "en": ("Finds env vars your code reads but .env.example forgot.", "Knows .NET config, pydantic, Prisma, compose and SDKs."),
+            "ru": ("Находит переменные, которые код читает, а .env.example забыл.", "Понимает конфиг .NET, pydantic, Prisma, compose и SDK."),
+        },
+        "tags": {"en": "NODE.JS · CLI · 0 DEPENDENCIES · MIT", "ru": "NODE.JS · CLI · 0 ЗАВИСИМОСТЕЙ · MIT"},
+    },
+}
+
+
+def project_card(key: str, lang: str, theme: str) -> str:
+    """Project card: name, two lines, tags; a sonar sweeps on the right and lights up the keys it finds."""
+    c = THEMES[theme]
+    p = PROJECTS[key]
+    w, h = 1200, 200
+    pad = 40
+    name_size = 56
+    name_w = DISPLAY.width(p["name"], name_size, 3)
+    l1, l2 = p["lines"][lang]
+    # sonar
+    cx, cy, r = w - 140, h / 2, 72
+    period = 4.0
+    blips = [(-60, 0.55), (35, 0.8), (150, 0.4), (230, 0.7)]  # (degrees clockwise from 12 o'clock, radius share)
+    style = (
+        f"@keyframes sweep{{to{{transform:rotate(360deg)}}}}"
+        f".sw{{transform-origin:{cx}px {cy}px;animation:sweep {period}s linear infinite}}"
+        f"@keyframes ping{{0%{{opacity:.7;transform:scale(.08)}}100%{{opacity:0;transform:scale(1)}}}}"
+        f".pg{{transform-origin:{cx}px {cy}px;animation:ping {period / 2}s ease-out infinite}}"
+        "@keyframes blip{0%{opacity:1;transform:scale(1.6)}12%{transform:scale(1)}70%,100%{opacity:0}}"
+        ".bl{transform-box:fill-box;transform-origin:center;opacity:0;animation:blip " + f"{period}s linear infinite}}"
+        f"@keyframes glide{{0%{{transform:translateX(-160px)}}100%{{transform:translateX({w}px)}}}}"
+        ".gl{animation:glide 3.4s cubic-bezier(.6,0,.4,1) infinite}"
+        "@keyframes nudge{0%,60%,100%{transform:none}75%{transform:translate(5px,-5px)}}"
+        ".arw{animation:nudge 2.6s ease-in-out infinite}"
+        "@keyframes rise{from{opacity:0;transform:translateY(14px)}}"
+        ".tt{animation:rise .6s cubic-bezier(.2,.8,.2,1) backwards}" + REDUCED
+    )
+    import math
+    def polar(deg: float, rad: float) -> tuple[float, float]:
+        a = math.radians(deg)
+        return cx + rad * math.sin(a), cy - rad * math.cos(a)
+    tail_x, tail_y = polar(-50, r)
+    rings = "".join(f'<circle cx="{cx}" cy="{cy}" r="{rr:.0f}" fill="none" stroke="{c["line"]}" stroke-width="1.5"/>' for rr in (r / 3, r * 2 / 3, r))
+    cross = (
+        f'<path d="M{cx - r} {cy}H{cx + r}M{cx} {cy - r}V{cy + r}" stroke="{c["line"]}" stroke-width="1"/>'
+    )
+    dots = "".join(
+        f'<circle class="bl" style="animation-delay:{(deg % 360) / 360 * period - period:.2f}s" '
+        f'cx="{polar(deg, share * r)[0]:.1f}" cy="{polar(deg, share * r)[1]:.1f}" r="4.5" fill="{ACCENT}"/>'
+        for deg, share in blips
+    )
+    sonar = (
+        f'<linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{ACCENT}" stop-opacity="0"/>'
+        f'<stop offset="1" stop-color="{ACCENT}" stop-opacity=".28"/></linearGradient>'
+        + rings + cross
+        + f'<circle class="pg" cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{ACCENT}" stroke-width="2"/>'
+        + f'<g class="sw"><path d="M{cx} {cy}L{tail_x:.1f} {tail_y:.1f}A{r} {r} 0 0 1 {cx} {cy - r}Z" fill="url(#trail)"/>'
+        + f'<path d="M{cx} {cy}V{cy - r}" stroke="{ACCENT}" stroke-width="2.5"/></g>'
+        + dots
+        + f'<circle cx="{cx}" cy="{cy}" r="4" fill="{ACCENT}"/>'
+    )
+    body = (
+        f'<clipPath id="edge"><rect x="0" y="{h - 3}" width="{w}" height="3"/></clipPath>'
+        f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>'
+        f'<g clip-path="url(#edge)"><rect class="gl" x="0" y="{h - 3}" width="160" height="3" fill="{ACCENT}"/></g>'
+        f'<path class="tt" fill="{c["ink"]}" d="{DISPLAY.path(p["name"], name_size, pad, 74, 3)}"/>'
+        f'<g class="arw">{arrow(pad + name_w + 20, 70, 18, ACCENT, 2.6)}</g>'
+        f'<path class="tt" style="animation-delay:.08s" fill="{c["ink"]}" d="{MONO.path(l1, 18, pad, 114)}"/>'
+        f'<path class="tt" style="animation-delay:.14s" fill="{c["muted"]}" d="{MONO.path(l2, 18, pad, 142)}"/>'
+        f'<path class="tt" style="animation-delay:.2s" fill="{ACCENT}" d="{MONO.path(p["tags"][lang], 13, pad, 176, 2)}"/>'
+        + sonar
+    )
+    return svg(w, h, body, style, f'{p["name"]}: {l1}')
+
+
 # ---------------------------------------------------------------- footer
 
 def footer(lang: str, theme: str) -> str:
@@ -460,6 +540,8 @@ def main() -> None:
             write(f"footer-{lang}-{theme}.svg", footer(lang, theme))
             for i, (key, (kanji, titles)) in enumerate(SECTIONS.items(), 1):
                 write(f"section-{key}-{lang}-{theme}.svg", section(i, kanji, titles[lang], theme))
+            for key in PROJECTS:
+                write(f"project-{key}-{lang}-{theme}.svg", project_card(key, lang, theme))
             write(f"lang-{lang}-on-{theme}.svg", pill(lang.upper(), True, theme))
             write(f"lang-{lang}-off-{theme}.svg", pill(lang.upper(), False, theme))
         write(f"btn-telegram-{theme}.svg", button("TELEGRAM", theme))

@@ -28,17 +28,17 @@ TEXT = {
             f'<a href="{REPO}/blob/main/README.ru.md">{pic("lang-ru-off", "Русский", H32)}</a>'
         ),
         "banner_alt": "Jutaru — fullstack developer",
-        "titles": {"about": "About", "stack": "Stack", "activity": "Activity", "contact": "Contact"},
+        "titles": {"about": "About", "projects": "Projects", "stack": "Stack", "activity": "Activity", "contact": "Contact"},
         "about": (
             "I'm **Tamerlan**, online — **Jutaru**. A fullstack developer from Kazakhstan: I own the whole product, "
             "from the interface and API to the database, Docker and deploy.\n\n"
-            "Right now I'm polishing my own projects — they'll land here soon."
+            "I build dev tools I'd want myself; the first one is out, more are on the way."
         ),
         "code": """const jutaru = {
   role: "fullstack developer",
   location: "Kazakhstan, UTC+5",
   focus: ["product UI", "APIs", "databases", "infra & deploy"],
-  now: "polishing pet projects for this page",
+  now: "building dev tools, starting with envsonar",
   motto: "ship it, then make it beautiful",
 };""",
         "stack_alt": [
@@ -47,6 +47,7 @@ TEXT = {
             "Data and infra: PostgreSQL, MySQL, SQLite, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Contribution graph eaten by a snake",
+        "envsonar_alt": "envsonar: finds env vars your code reads but .env.example forgot",
         "footer_alt": "Jutaru, built in Kazakhstan",
     },
     "ru": {
@@ -55,17 +56,17 @@ TEXT = {
             f'{pic("lang-ru-on", "Русский", H32)}'
         ),
         "banner_alt": "Jutaru — fullstack-разработчик",
-        "titles": {"about": "Обо мне", "stack": "Стек", "activity": "Активность", "contact": "Связь"},
+        "titles": {"about": "Обо мне", "projects": "Проекты", "stack": "Стек", "activity": "Активность", "contact": "Связь"},
         "about": (
             "Я **Тамерлан**, в сети — **Jutaru**. Fullstack-разработчик из Казахстана: отвечаю за продукт целиком — "
             "от интерфейса и API до базы данных, Docker и деплоя.\n\n"
-            "Сейчас довожу до ума свои проекты — скоро они появятся здесь."
+            "Делаю инструменты для разработчиков, которыми пользовался бы сам; первый уже вышел, следующие на подходе."
         ),
         "code": """const jutaru = {
   role: "fullstack-разработчик",
   location: "Казахстан, UTC+5",
   focus: ["продуктовый UI", "API", "базы данных", "инфраструктура и деплой"],
-  now: "довожу пет-проекты для этой страницы",
+  now: "делаю dev-инструменты, первый — envsonar",
   motto: "сначала выпусти, потом сделай красиво",
 };""",
         "stack_alt": [
@@ -74,6 +75,7 @@ TEXT = {
             "Данные и инфраструктура: PostgreSQL, MySQL, SQLite, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Змейка съедает граф контрибуций",
+        "envsonar_alt": "envsonar: находит переменные, которые код читает, а .env.example забыл",
         "footer_alt": "Jutaru, сделано в Казахстане",
     },
 }
@@ -109,6 +111,10 @@ def readme(lang: str) -> str:
 ```ts
 {t["code"]}
 ```
+
+{pic(f"section-projects-{lang}", ti["projects"])}
+
+<a href="https://github.com/jutaru-dev/envsonar">{pic(f"project-envsonar-{lang}", t["envsonar_alt"])}</a>
 
 {pic(f"section-stack-{lang}", ti["stack"])}
 
