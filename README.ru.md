@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/TamerlanWebd"><picture>
+<a href="https://github.com/jutaru-dev"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/lang-en-off-light.svg" />
   <img src="assets/lang-en-off-dark.svg" height="32" alt="English" />
 </picture></a>
@@ -52,9 +52,9 @@ const jutaru = {
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output/snake-light.svg" />
-  <img alt="Змейка съедает граф контрибуций" src="https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output/snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jutaru-dev/jutaru-dev/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jutaru-dev/jutaru-dev/output/snake-light.svg" />
+  <img alt="Змейка съедает граф контрибуций" src="https://raw.githubusercontent.com/jutaru-dev/jutaru-dev/output/snake-dark.svg" width="100%" />
 </picture>
 
 <picture>

@@ -278,7 +278,7 @@ def banner(lang: str, theme: str) -> str:
     )
 
     meta_left = MONO.path(t["left"], 16, 70, 66, 1.5)
-    handle = "UTC+5 · @TAMERLANWEBD"
+    handle = "UTC+5 · @JUTARU-DEV"
     hw = MONO.width(handle, 16, 1.5)
     meta_right = MONO.path(handle, 16, jp_x - 44 - hw, 66, 1.5)
     grain_def = (

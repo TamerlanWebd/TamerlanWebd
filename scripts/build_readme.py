@@ -5,8 +5,8 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "https://github.com/TamerlanWebd/TamerlanWebd"
-RAW = "https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output"
+REPO = "https://github.com/jutaru-dev/jutaru-dev"
+RAW = "https://raw.githubusercontent.com/jutaru-dev/jutaru-dev/output"
 
 
 H32 = 'height="32"'
@@ -51,7 +51,7 @@ TEXT = {
     },
     "ru": {
         "switch": (
-            f'<a href="https://github.com/TamerlanWebd">{pic("lang-en-off", "English", H32)}</a>\n'
+            f'<a href="https://github.com/jutaru-dev">{pic("lang-en-off", "English", H32)}</a>\n'
             f'{pic("lang-ru-on", "Русский", H32)}'
         ),
         "banner_alt": "Jutaru — fullstack-разработчик",
