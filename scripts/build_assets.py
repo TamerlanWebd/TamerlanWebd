@@ -395,24 +395,36 @@ def pill(label: str, active: bool, theme: str, w: int = 72) -> str:
     return svg(w, h, body, "", label)
 
 
+# 20×20 line icons, drawn in the accent colour
+ICONS = {
+    "TELEGRAM": "M2 9.6L18.6 3.2L15.6 17.2L10.4 12.8L7.4 11.4Z M18.6 3.2L10.4 12.8L9.6 16.8L12.4 14.6",
+    "EMAIL": "M1.5 4.5H18.5V16.5H1.5Z M1.5 5L10 11.5L18.5 5",
+}
+
+
 def button(label: str, theme: str) -> str:
-    """Contact button: a light slides along the bottom edge and the arrow nudges."""
+    """Contact button: icon, label, arrow; a light slides along the bottom edge."""
     c = THEMES[theme]
     size, h = 16, 48
     lw = MONO.width(label, size, 2)
-    w = int(lw + 76)
+    icon_x, text_x = 20, 52
+    w = int(text_x + lw + 54)
     style = (
         f"@keyframes glide{{0%{{transform:translateX(-60px)}}100%{{transform:translateX({w}px)}}}}"
         ".gl{animation:glide 2.6s cubic-bezier(.6,0,.4,1) infinite}"
         "@keyframes nudge{0%,60%,100%{transform:none}75%{transform:translate(4px,-4px)}}"
-        ".arw{animation:nudge 2.6s ease-in-out infinite}" + REDUCED
+        ".arw{animation:nudge 2.6s ease-in-out infinite}"
+        "@keyframes bob{0%,100%{transform:none}50%{transform:translateY(-2px)}}"
+        ".ic{animation:bob 2.6s ease-in-out infinite}" + REDUCED
     )
     body = (
         f'<clipPath id="edge"><rect x="0" y="{h - 3}" width="{w}" height="3"/></clipPath>'
         f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>'
         f'<g clip-path="url(#edge)"><rect class="gl" x="0" y="{h - 3}" width="60" height="3" fill="{ACCENT}"/></g>'
-        f'<path fill="{c["ink"]}" d="{MONO.path(label, size, 22, 30, 2)}"/>'
-        f'<g class="arw">{arrow(w - 38, 31, 13, ACCENT, 2.2)}</g>'
+        f'<g class="ic"><path transform="translate({icon_x} 14)" d="{ICONS[label]}" fill="none" stroke="{ACCENT}" '
+        f'stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>'
+        f'<path fill="{c["ink"]}" d="{MONO.path(label, size, text_x, 30, 2)}"/>'
+        f'<g class="arw">{arrow(w - 34, 31, 13, ACCENT, 2.2)}</g>'
     )
     return svg(w, h, body, style, label)
 
