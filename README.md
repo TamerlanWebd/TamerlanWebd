@@ -40,10 +40,12 @@ const jutaru = {
   <img src="assets/section-projects-en-dark.svg" width="100%" alt="Projects" />
 </picture>
 
-<a href="https://github.com/jutaru-dev/envsonar"><picture>
+<p>
+  <a href="https://github.com/jutaru-dev/envsonar"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/project-envsonar-en-light.svg" />
   <img src="assets/project-envsonar-en-dark.svg" width="100%" alt="envsonar: finds env vars your code reads but .env.example forgot" />
 </picture></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-en-light.svg" />

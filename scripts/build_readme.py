@@ -114,7 +114,9 @@ def readme(lang: str) -> str:
 
 {pic(f"section-projects-{lang}", ti["projects"])}
 
-<a href="https://github.com/jutaru-dev/envsonar">{pic(f"project-envsonar-{lang}", t["envsonar_alt"])}</a>
+<p>
+  <a href="https://github.com/jutaru-dev/envsonar">{pic(f"project-envsonar-{lang}", t["envsonar_alt"])}</a>
+</p>
 
 {pic(f"section-stack-{lang}", ti["stack"])}
 
