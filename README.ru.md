@@ -1,0 +1,81 @@
+<p align="center">
+<a href="https://github.com/TamerlanWebd"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/lang-en-off-light.svg" />
+  <img src="assets/lang-en-off-dark.svg" height="32" alt="English" />
+</picture></a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/lang-ru-on-light.svg" />
+  <img src="assets/lang-ru-on-dark.svg" height="32" alt="Русский" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-ru-light.svg" />
+  <img src="assets/banner-ru-dark.svg" width="100%" alt="Jutaru — fullstack-разработчик" />
+</picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-about-ru-light.svg" />
+  <img src="assets/section-about-ru-dark.svg" width="100%" alt="Обо мне" />
+</picture>
+
+Я **Тамерлан**, в сети — **Jutaru**. Fullstack-разработчик из Казахстана: отвечаю за продукт целиком — от интерфейса и API до базы данных, Docker и деплоя.
+
+Сейчас довожу до ума свои проекты — скоро они появятся здесь.
+
+```ts
+const jutaru = {
+  role: "fullstack-разработчик",
+  location: "Казахстан, UTC+5",
+  focus: ["продуктовый UI", "API", "базы данных", "инфраструктура и деплой"],
+  now: "довожу пет-проекты для этой страницы",
+  motto: "сначала выпусти, потом сделай красиво",
+};
+```
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-ru-light.svg" />
+  <img src="assets/section-stack-ru-dark.svg" width="100%" alt="Стек" />
+</picture>
+
+<p>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Ctailwind&theme=light" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind&theme=dark" height="44" alt="Фронтенд: TypeScript, JavaScript, React, Next.js, Vue, Tailwind" /></picture><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet%2Ccs%2Claravel%2Cphp%2Cpy%2Cnodejs&theme=light" /><img src="https://skillicons.dev/icons?i=dotnet,cs,laravel,php,py,nodejs&theme=dark" height="44" alt="Бэкенд: .NET, C#, Laravel, PHP, Python, Node.js" /></picture><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Cdocker%2Clinux%2Cgit%2Cgithubactions&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,git,githubactions&theme=dark" height="44" alt="Данные и инфраструктура: PostgreSQL, MongoDB, Docker, Linux, Git, GitHub Actions" /></picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-activity-ru-light.svg" />
+  <img src="assets/section-activity-ru-dark.svg" width="100%" alt="Активность" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output/snake-light.svg" />
+  <img alt="Змейка съедает граф контрибуций" src="https://raw.githubusercontent.com/TamerlanWebd/TamerlanWebd/output/snake-dark.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-contact-ru-light.svg" />
+  <img src="assets/section-contact-ru-dark.svg" width="100%" alt="Связь" />
+</picture>
+
+<p>
+  <a href="https://t.me/TamerlanZR"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/btn-telegram-light.svg" />
+  <img src="assets/btn-telegram-dark.svg" height="48" alt="Telegram" />
+</picture></a>
+  <a href="mailto:zanshugurov07@gmail.com"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" />
+  <img src="assets/btn-email-dark.svg" height="48" alt="Email" />
+</picture></a>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-ru-light.svg" />
+  <img src="assets/footer-ru-dark.svg" width="100%" alt="Jutaru, сделано в Казахстане" />
+</picture>
+</p>
