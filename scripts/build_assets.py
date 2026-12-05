@@ -123,10 +123,14 @@ def write(name: str, content: str) -> None:
 
 
 def arrow(x: float, y: float, size: float, color: str, width: float = 2.2) -> str:
-    """North-east arrow, (x, y) = bottom-left corner."""
+    """North-east arrow, (x, y) = bottom-left corner. Mitred head, butt-ended shaft: no caps poke past the tip."""
+    tip_x, tip_y = x + size, y - size
+    head = size * 0.62
     return (
-        f'<path d="M{x} {y}L{x + size} {y - size}M{x + size * 0.3} {y - size}H{x + size}V{y - size * 0.7}" '
-        f'fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="square"/>'
+        f'<g fill="none" stroke="{color}" stroke-width="{width}">'
+        f'<path d="M{x} {y}L{tip_x - width * 0.5:.2f} {tip_y + width * 0.5:.2f}" stroke-linecap="butt"/>'
+        f'<path d="M{tip_x - head:.2f} {tip_y}H{tip_x}V{tip_y + head:.2f}" stroke-linejoin="miter" stroke-linecap="butt"/>'
+        f"</g>"
     )
 
 
@@ -392,22 +396,21 @@ def pill(label: str, active: bool, theme: str, w: int = 72) -> str:
 
 
 def button(label: str, theme: str) -> str:
-    """Contact button with a light running around its border and a nudging arrow."""
+    """Contact button: a light slides along the bottom edge and the arrow nudges."""
     c = THEMES[theme]
     size, h = 16, 48
     lw = MONO.width(label, size, 2)
     w = int(lw + 76)
-    perim = 2 * (w - 2 + h - 2)
     style = (
-        f"@keyframes orbit{{to{{stroke-dashoffset:-{perim}}}}}"
-        ".orb{animation:orbit 2.6s linear infinite}"
+        f"@keyframes glide{{0%{{transform:translateX(-60px)}}100%{{transform:translateX({w}px)}}}}"
+        ".gl{animation:glide 2.6s cubic-bezier(.6,0,.4,1) infinite}"
         "@keyframes nudge{0%,60%,100%{transform:none}75%{transform:translate(4px,-4px)}}"
         ".arw{animation:nudge 2.6s ease-in-out infinite}" + REDUCED
     )
     body = (
+        f'<clipPath id="edge"><rect x="0" y="{h - 3}" width="{w}" height="3"/></clipPath>'
         f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>'
-        f'<rect class="orb" x="1" y="1" width="{w - 2}" height="{h - 2}" fill="none" stroke="{ACCENT}" '
-        f'stroke-width="2" stroke-dasharray="70 {perim - 70}"/>'
+        f'<g clip-path="url(#edge)"><rect class="gl" x="0" y="{h - 3}" width="60" height="3" fill="{ACCENT}"/></g>'
         f'<path fill="{c["ink"]}" d="{MONO.path(label, size, 22, 30, 2)}"/>'
         f'<g class="arw">{arrow(w - 38, 31, 13, ACCENT, 2.2)}</g>'
     )

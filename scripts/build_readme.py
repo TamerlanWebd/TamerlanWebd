@@ -42,9 +42,9 @@ TEXT = {
   motto: "ship it, then make it beautiful",
 };""",
         "stack_alt": [
-            "Frontend: TypeScript, JavaScript, React, Next.js, Vue, Tailwind",
-            "Backend: .NET, C#, Laravel, PHP, Python, Node.js",
-            "Data and infra: PostgreSQL, MongoDB, Docker, Linux, Git, GitHub Actions",
+            "Frontend: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
+            "Backend: .NET, C#, Laravel, PHP, Python, FastAPI, Node.js",
+            "Data and infra: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Contribution graph eaten by a snake",
         "footer_alt": "Jutaru, built in Kazakhstan",
@@ -69,16 +69,20 @@ TEXT = {
   motto: "сначала выпусти, потом сделай красиво",
 };""",
         "stack_alt": [
-            "Фронтенд: TypeScript, JavaScript, React, Next.js, Vue, Tailwind",
-            "Бэкенд: .NET, C#, Laravel, PHP, Python, Node.js",
-            "Данные и инфраструктура: PostgreSQL, MongoDB, Docker, Linux, Git, GitHub Actions",
+            "Фронтенд: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite",
+            "Бэкенд: .NET, C#, Laravel, PHP, Python, FastAPI, Node.js",
+            "Данные и инфраструктура: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git",
         ],
         "snake_alt": "Змейка съедает граф контрибуций",
         "footer_alt": "Jutaru, сделано в Казахстане",
     },
 }
 
-ICONS = ["ts,js,react,nextjs,vue,tailwind", "dotnet,cs,laravel,php,py,nodejs", "postgres,mongodb,docker,linux,git,githubactions"]
+ICONS = [
+    "ts,js,react,nextjs,vue,nuxtjs,tailwind,vite",
+    "dotnet,cs,laravel,php,py,fastapi,nodejs",
+    "postgres,prisma,supabase,firebase,docker,githubactions,git",
+]
 
 
 def readme(lang: str) -> str:

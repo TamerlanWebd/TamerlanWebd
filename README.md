@@ -41,9 +41,9 @@ const jutaru = {
 </picture>
 
 <p>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Ctailwind&theme=light" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind&theme=dark" height="44" alt="Frontend: TypeScript, JavaScript, React, Next.js, Vue, Tailwind" /></picture><br/>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet%2Ccs%2Claravel%2Cphp%2Cpy%2Cnodejs&theme=light" /><img src="https://skillicons.dev/icons?i=dotnet,cs,laravel,php,py,nodejs&theme=dark" height="44" alt="Backend: .NET, C#, Laravel, PHP, Python, Node.js" /></picture><br/>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Cdocker%2Clinux%2Cgit%2Cgithubactions&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,git,githubactions&theme=dark" height="44" alt="Data and infra: PostgreSQL, MongoDB, Docker, Linux, Git, GitHub Actions" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Cnuxtjs%2Ctailwind%2Cvite&theme=light" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,tailwind,vite&theme=dark" height="44" alt="Frontend: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Vite" /></picture><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet%2Ccs%2Claravel%2Cphp%2Cpy%2Cfastapi%2Cnodejs&theme=light" /><img src="https://skillicons.dev/icons?i=dotnet,cs,laravel,php,py,fastapi,nodejs&theme=dark" height="44" alt="Backend: .NET, C#, Laravel, PHP, Python, FastAPI, Node.js" /></picture><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cprisma%2Csupabase%2Cfirebase%2Cdocker%2Cgithubactions%2Cgit&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,firebase,docker,githubactions,git&theme=dark" height="44" alt="Data and infra: PostgreSQL, Prisma, Supabase, Firebase, Docker, GitHub Actions, Git" /></picture>
 </p>
 
 <picture>
